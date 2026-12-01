@@ -1,0 +1,1371 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biossol Energia | Energia solar em Natal, do projeto à homologação</title>
+<meta name="description" content="Engenharia solar em Natal e em todo o RN: estudo da sua conta, projeto, instalação, homologação na Cosern e pós-venda. Simule sua economia pelo WhatsApp.">
+<meta name="theme-color" content="#F7F3EA">
+<link rel="canonical" href="https://site-biossol-energia.vercel.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Biossol Energia | Energia solar em Natal">
+<meta property="og:description" content="Do projeto à homologação na Cosern. Mande a foto da sua conta de luz e simule sua economia pelo WhatsApp.">
+<meta property="og:url" content="https://site-biossol-energia.vercel.app/">
+<meta property="og:image" content="https://site-biossol-energia.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Biossol Energia | Energia solar em Natal">
+<meta name="twitter:description" content="Do projeto à homologação na Cosern. Mande a foto da sua conta de luz e simule sua economia pelo WhatsApp.">
+<meta name="twitter:image" content="https://site-biossol-energia.vercel.app/og-image.jpg">
+<link rel="preload" href="fonts/bricolage-grotesque-300-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/01-hero-fim-de-tarde-900.webp"
+      imagesrcset="img/01-hero-fim-de-tarde-800.webp 800w, img/01-hero-fim-de-tarde-900.webp 900w"
+      imagesizes="(min-width: 820px) 44vw, 100vw" fetchpriority="high">
+
+<script>
+  /* Abertura: só roda com JS e sem preferência por menos movimento.
+     Se algo falhar, a trava de segurança libera a página em 3,5s. */
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      d.classList.add('motion', 'intro');
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      window.__introSafety = setTimeout(function () {
+        d.classList.remove('intro');
+        d.classList.add('intro-done');
+      }, /lento=/.test(location.search) ? 20000 : 3500);
+    }
+  })();
+  /* Vercel Web Analytics: fila de eventos até o script carregar */
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://site-biossol-energia.vercel.app/#empresa",
+  "name": "Biossol Energia",
+  "description": "Engenharia solar: projeto, instalação, homologação na Cosern e pós-venda de sistemas de energia solar para residências, comércios e indústrias no Rio Grande do Norte.",
+  "url": "https://site-biossol-energia.vercel.app/",
+  "telephone": "+55 84 98809-1010",
+  "image": "https://site-biossol-energia.vercel.app/og-image.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. João Célso Filho, 1950",
+    "addressLocality": "Natal",
+    "addressRegion": "RN",
+    "postalCode": "59064-320",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -5.8279245, "longitude": -35.2230445 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "09:00", "closes": "17:00"
+  }],
+  "areaServed": [{ "@type": "State", "name": "Rio Grande do Norte" }, { "@type": "State", "name": "Rio de Janeiro" }],
+  "sameAs": ["https://www.instagram.com/biossolenergia/"],
+  "hasMap": "https://www.google.com/maps/place/BIOSSOL+ENERGIA/@-5.8279245,-35.2230445,17z/data=!4m6!3m5!1s0x7b257d0051cbca7:0xbd2a4f2445df94a4!8m2!3d-5.8279245!4d-35.2230445!16s%2Fg%2F11nj97_pw0"
+}
+</script>
+
+<style>
+  @font-face {
+    font-family: 'Bricolage Grotesque';
+    src: url('fonts/bricolage-grotesque-300-700.woff2') format('woff2');
+    font-weight: 300 700; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('fonts/ibm-plex-sans-400-500.woff2') format('woff2');
+    font-weight: 400 500; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  :root {
+    --green: #2F6024;
+    --leaf: #3E7A2E;
+    --cream: #F7F3EA;
+    --sand: #EDE5D3;
+    --gold: #F5B800;
+    --ink: #14231A;
+    --ink-soft: #2b3a30;
+    --night: #0E2416;
+
+    --ease: cubic-bezier(.22, 1, .36, 1); /* equivalente CSS ao power3.out */
+    --d1: .6s; --d2: .9s; --d3: 1.2s;
+
+    --gut: clamp(20px, 4vw, 64px);
+    --head: 76px;
+    --sec: clamp(96px, 14vh, 168px);
+    --display: 'Bricolage Grotesque', 'Arial Narrow', system-ui, sans-serif;
+    --text: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--head) + 12px); }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--text);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  p { margin: 0; }
+  :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 4px; }
+  .is-dark :focus-visible { outline-color: var(--gold); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--green); color: #fff; padding: 10px 16px; border-radius: 8px; }
+  .skip:focus { top: 12px; }
+
+  /* ---------- Seções: cada uma declara sua cor; com movimento, o body troca de cor sem corte ---------- */
+  .sec { position: relative; padding: var(--sec) var(--gut); background: var(--bg, var(--cream)); }
+  .motion .sec { background: transparent; }
+  .is-dark { color: var(--cream); }
+
+  .h2 {
+    margin: 0;
+    font-family: var(--display); font-optical-sizing: auto;
+    font-weight: 600; letter-spacing: -.035em; line-height: .98;
+    font-size: clamp(2.3rem, 4.6vw, 4.6rem);
+    max-width: 16ch;
+  }
+  .h2 em { font-style: normal; font-weight: 300; color: var(--green); letter-spacing: -.02em; }
+  .is-dark .h2 em { color: var(--gold); }
+  .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em; }
+  .w > span { display: inline-block; }
+  .motion [data-split] .w > span { transform: translateY(105%); }
+  .motion [data-split].is-in .w > span { transform: none; transition: transform var(--d2) var(--ease); transition-delay: calc(var(--i) * 45ms); }
+
+  .motion [data-reveal] { opacity: 0; transform: translateY(24px); }
+  .motion [data-reveal].is-in { opacity: 1; transform: none; transition: opacity var(--d2) var(--ease), transform var(--d2) var(--ease); transition-delay: var(--delay, 0s); }
+
+  .lede { max-width: 46ch; color: var(--ink-soft); }
+  .is-dark .lede { color: rgba(247, 243, 234, .8); }
+
+  /* divisória com o motivo: linha do horizonte e um sol baixo */
+  .horizon-div { position: relative; height: 1.5px; background: currentColor; opacity: .9; margin: 0 var(--gut); }
+  .horizon-div::after {
+    content: ''; position: absolute; left: var(--sun-x, 72%); bottom: 1px; width: 28px; height: 14px;
+    background: var(--gold); border-radius: 28px 28px 0 0; transform: translateX(-50%);
+  }
+  .motion .horizon-div { transform: scaleX(0); transform-origin: left; }
+  .motion .horizon-div.is-in { transform: none; transition: transform var(--d3) var(--ease); }
+  .motion .horizon-div::after { transform: translate(-50%, 101%); }
+  .motion .horizon-div.is-in::after { transform: translate(-50%, 0); transition: transform var(--d2) var(--ease) .5s; }
+  .horizon-wrap { color: var(--green); overflow: hidden; padding-top: 16px; }
+
+  /* foto: zoom leve de dentro para fora ao entrar */
+  .zoom img { transform: scale(1); }
+  .motion .zoom img { transform: scale(1.08); }
+  .motion .zoom.is-in img { transform: scale(1); transition: transform 1.6s var(--ease); }
+
+  /* ---------- Botões ---------- */
+  .btn-wa {
+    position: relative; overflow: hidden; isolation: isolate;
+    display: inline-flex; align-items: center; gap: 12px;
+    min-height: 56px; padding: 0 26px 0 22px;
+    border-radius: 999px; background: var(--green); color: #fff;
+    font-weight: 500; font-size: 1.05rem; text-decoration: none; line-height: 1.2;
+    transition: background-color var(--d1) var(--ease), transform var(--d1) var(--ease);
+  }
+  .btn-wa:hover { background: #24501b; transform: translateY(-2px); }
+  .btn-wa svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
+  .btn-wa::after {
+    /* brilho que atravessa: o reflexo do sol na placa */
+    content: ''; position: absolute; z-index: -1; top: 0; bottom: 0; left: -40%; width: 30%;
+    background: linear-gradient(100deg, transparent, rgba(245, 184, 0, .45), transparent);
+    transform: skewX(-18deg) translateX(0);
+    animation: glint 6s var(--ease) 3.2s infinite;
+  }
+  .btn-wa--gold { background: var(--gold); color: var(--night); }
+  .btn-wa--gold:hover { background: #ffc61a; }
+  .btn-wa--gold::after { background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .55), transparent); }
+  @keyframes glint {
+    0%, 82% { transform: skewX(-18deg) translateX(0); }
+    100% { transform: skewX(-18deg) translateX(520%); }
+  }
+  .btn-line {
+    display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px;
+    border-radius: 999px; border: 1.5px solid currentColor; text-decoration: none; font-weight: 500; font-size: 1rem;
+    transition: background-color var(--d1) var(--ease), color var(--d1) var(--ease);
+  }
+  .btn-line svg { width: 20px; height: 20px; fill: currentColor; }
+  .btn-line:hover { background: var(--green); border-color: var(--green); color: #fff; }
+
+  .link-arrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+
+  /* ---------- Cabeçalho ---------- */
+  .site-header {
+    position: fixed; inset: 0 0 auto 0; z-index: 60;
+    height: var(--head);
+    display: flex; align-items: center; gap: 28px;
+    padding: 0 var(--gut);
+    transition: background-color var(--d1) var(--ease), box-shadow var(--d1) var(--ease);
+  }
+  .site-header.is-solid {
+    background: rgba(247, 243, 234, .94);
+    box-shadow: 0 1px 0 rgba(20, 35, 26, .08);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .logo { display: block; width: 118px; flex: none; position: relative; z-index: 2; }
+  .logo img { width: 100%; }
+  .nav { display: flex; gap: 28px; margin-left: auto; }
+  .nav a { font-size: .95rem; font-weight: 500; text-decoration: none; position: relative; padding: 6px 0; }
+  .nav a::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--green);
+    transform: scaleX(0); transform-origin: left; transition: transform var(--d1) var(--ease);
+  }
+  .nav a:hover::after, .nav a:focus-visible::after { transform: scaleX(1); }
+
+  .sunpath { width: 44px; height: 24px; flex: none; }
+  .sunpath path { fill: none; stroke: var(--green); stroke-width: 1.5; opacity: .35; }
+  .sunpath circle { fill: var(--gold); }
+  .sunpath line { stroke: var(--green); stroke-width: 1.5; }
+
+  .head-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: .95rem; font-weight: 500; text-decoration: none;
+    padding: 10px 16px; border-radius: 999px; border: 1.5px solid var(--green); color: var(--green);
+    transition: background-color var(--d1) var(--ease), color var(--d1) var(--ease);
+  }
+  .head-cta:hover { background: var(--green); color: #fff; }
+  .head-cta svg { width: 18px; height: 18px; fill: currentColor; }
+  .menu-btn { display: none; }
+
+  /* menu do celular: abre por máscara circular a partir do botão */
+  .menu {
+    position: fixed; inset: 0; z-index: 55; background: var(--cream);
+    padding: calc(var(--head) + 32px) var(--gut) 40px;
+    display: flex; flex-direction: column; gap: 6px;
+    clip-path: circle(0 at calc(100% - var(--gut) - 22px) calc(var(--head) / 2));
+    visibility: hidden;
+    transition: clip-path var(--d2) var(--ease), visibility 0s linear var(--d2);
+  }
+  .menu.open { clip-path: circle(150% at calc(100% - var(--gut) - 22px) calc(var(--head) / 2)); visibility: visible; transition: clip-path var(--d2) var(--ease); }
+  .menu a.menu__link {
+    font-family: var(--display); font-weight: 600; font-size: 2.2rem; letter-spacing: -.03em; line-height: 1.15;
+    text-decoration: none; padding: 6px 0; border-bottom: 1.5px solid rgba(47, 96, 36, .25);
+  }
+  .menu .btn-wa { margin-top: 28px; justify-content: center; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    padding: calc(var(--head) + 24px) var(--gut) 36px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+    grid-template-rows: 1fr auto;
+    column-gap: clamp(24px, 5vw, 96px);
+    grid-template-areas: "title media" "cta lead";
+  }
+  .hero__horizon {
+    position: absolute; left: 0; right: 0; height: 1.5px; background: var(--green);
+    top: var(--hy, 70%); transform-origin: left center;
+  }
+  .hero__title {
+    grid-area: title; align-self: end;
+    margin: 0 0 clamp(20px, 3vh, 36px);
+    font-family: var(--display); font-optical-sizing: auto;
+    font-weight: 650; letter-spacing: -.035em; line-height: .94;
+    font-size: clamp(2.6rem, 5.3vw, 5.6rem);
+    max-width: 11ch;
+  }
+  .hero__title .w { padding-bottom: .08em; margin-bottom: -.08em; }
+  .hero__title .hl { font-weight: 300; color: var(--green); letter-spacing: -.02em; }
+
+  .hero__media {
+    grid-area: media; align-self: end; justify-self: end;
+    position: relative; width: 100%; max-width: 640px;
+    height: clamp(300px, calc(100svh - var(--head) - 170px), 720px);
+  }
+  .arch { position: absolute; inset: 0; border-radius: 9999px 9999px 0 0; overflow: hidden; background: var(--sand); }
+  .arch img { width: 100%; height: 100%; object-fit: cover; }
+  .hero__media .arch img { height: 108%; object-position: 50% 60%; will-change: transform; }
+  .rim { position: absolute; inset: -16px -16px 0 -16px; border: 1.5px solid var(--gold); border-bottom: 0; border-radius: 9999px 9999px 0 0; pointer-events: none; }
+
+  .hero__lead {
+    grid-area: lead; justify-self: end; width: 100%; max-width: 640px;
+    padding-top: clamp(18px, 3vh, 30px); color: var(--ink-soft); line-height: 1.55;
+  }
+  .hero__cta { grid-area: cta; align-self: start; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; padding-top: clamp(18px, 3vh, 30px); }
+
+  .proof { display: inline-flex; align-items: center; gap: 10px; font-size: 1rem; text-decoration: none; }
+  .proof strong { font-weight: 500; }
+  .proof span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .proof svg { width: 20px; height: 20px; fill: none; stroke: var(--green); stroke-width: 1.5; stroke-linejoin: round; }
+
+  .hero__chips {
+    position: absolute; left: 18px; bottom: 18px; z-index: 2;
+    list-style: none; margin: 0; padding: 0;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+    font-size: .9rem; color: var(--ink);
+  }
+  .hero__chips li {
+    display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border-radius: 999px;
+    background: rgba(247, 243, 234, .92); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    box-shadow: 0 6px 18px rgba(14, 36, 22, .18);
+  }
+  .ico { width: 18px; height: 18px; fill: none; stroke: var(--green); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+  /* ---------- Manifesto ---------- */
+  .manifesto { --bg: var(--night); display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: end; }
+  .manifesto__text {
+    font-family: var(--display); font-weight: 500; letter-spacing: -.03em; line-height: 1.02;
+    font-size: clamp(2.1rem, 4.6vw, 4.8rem);
+  }
+  .manifesto__text .word { color: rgba(247, 243, 234, .2); transition: color .2s linear; }
+  .manifesto__text .word.on { color: var(--cream); }
+  .manifesto__text .word.gold.on { color: var(--gold); }
+  .no-motion-words .manifesto__text .word { color: var(--cream); }
+  .no-motion-words .manifesto__text .word.gold { color: var(--gold); }
+  .manifesto__src { margin-top: 28px; font-size: 1rem; color: rgba(247, 243, 234, .72); }
+  .manifesto__media { position: relative; aspect-ratio: 4 / 5; max-width: 460px; width: 100%; justify-self: end; }
+  .manifesto__media .arch { background: #1b3a25; }
+  /* grade das células do painel ao fundo do bloco escuro */
+  .grid-bg::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .07;
+    background-image: linear-gradient(var(--cream) 1px, transparent 1px), linear-gradient(90deg, var(--cream) 1px, transparent 1px);
+    background-size: 64px 96px;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent);
+            mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent);
+  }
+  .motion .manifesto__media .arch { clip-path: circle(0% at 50% 100%); }
+  .motion .manifesto__media.is-in .arch { clip-path: circle(120% at 50% 100%); transition: clip-path 1.6s var(--ease); }
+
+  /* ---------- Como funciona: linha do tempo ---------- */
+  .how { --bg: var(--cream); display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(40px, 7vw, 120px); }
+  .how__aside { position: sticky; top: calc(var(--head) + 40px); align-self: start; display: grid; gap: 28px; }
+  .how__photo { position: relative; aspect-ratio: 3 / 2; border-radius: 28px; overflow: hidden; max-width: 520px; }
+  .how__photo img { width: 100%; height: 100%; object-fit: cover; }
+  .steps { list-style: none; margin: 0; padding: 0 0 0 44px; position: relative; counter-reset: s; }
+  .steps__track, .steps__fill { position: absolute; left: 11px; top: 8px; bottom: 8px; width: 1.5px; }
+  .steps__track { background: rgba(47, 96, 36, .2); }
+  .steps__fill { background: var(--green); transform-origin: top; transform: scaleY(1); }
+  .motion .steps__fill { transform: scaleY(0); }
+  .step { position: relative; padding: 0 0 clamp(36px, 6vh, 56px); }
+  .step:last-child { padding-bottom: 0; }
+  .step::before {
+    /* marco: um pequeno sol que acende quando a linha chega */
+    content: ''; position: absolute; left: -41px; top: 6px; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--cream); border: 1.5px solid var(--green);
+    transition: background-color var(--d1) var(--ease), border-color var(--d1) var(--ease), transform var(--d1) var(--ease);
+  }
+  .step.on::before, .no-motion-steps .step::before { background: var(--gold); border-color: var(--gold); transform: scale(1.15); }
+  .step__n { font-family: var(--display); font-weight: 300; font-size: 1rem; color: var(--green); letter-spacing: .02em; }
+  .step h3 { margin: 2px 0 8px; font-family: var(--display); font-weight: 600; font-size: clamp(1.45rem, 2.2vw, 2rem); letter-spacing: -.025em; line-height: 1.1; }
+  .step p { color: var(--ink-soft); max-width: 46ch; }
+
+  /* ---------- Para cada telhado: bento ---------- */
+  .roofs { --bg: var(--sand); }
+  .roofs__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px 64px; margin-bottom: clamp(40px, 6vh, 72px); }
+  .bento {
+    display: grid; gap: clamp(14px, 1.6vw, 22px);
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-auto-rows: minmax(150px, auto);
+  }
+  .card { position: relative; border-radius: 28px; overflow: hidden; background: var(--cream); display: flex; flex-direction: column; justify-content: flex-end; min-height: 280px; }
+  .card--photo { color: var(--cream); }
+  .card--photo .card__img { position: absolute; inset: 0; }
+  .card--photo .card__img img { width: 100%; height: 100%; object-fit: cover; }
+  .card--photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 36, 22, 0) 35%, rgba(14, 36, 22, .82)); pointer-events: none; }
+  .card__body { position: relative; z-index: 2; padding: clamp(22px, 2.4vw, 34px); }
+  .card h3 { margin: 0 0 6px; font-family: var(--display); font-weight: 600; font-size: clamp(1.5rem, 2.3vw, 2.2rem); letter-spacing: -.025em; line-height: 1.05; }
+  .card p { font-size: 1rem; line-height: 1.5; max-width: 38ch; }
+  .card--photo p { color: rgba(247, 243, 234, .9); }
+  .c-res { grid-column: 1 / span 5; grid-row: span 3; min-height: 560px; }
+  .c-ind { grid-column: 6 / span 7; grid-row: span 2; }
+  .c-com { grid-column: 6 / span 3; grid-row: span 2; }
+  .c-esp { grid-column: 9 / span 4; grid-row: span 2; }
+  .c-man { grid-column: 1 / span 5; grid-row: span 1; background: var(--green); color: var(--cream); min-height: 0; justify-content: space-between; }
+  .c-man .card__body { display: flex; flex-direction: column; gap: 16px; height: 100%; justify-content: space-between; }
+  .c-man p { color: rgba(247, 243, 234, .88); }
+  .c-man .btn-line { align-self: flex-start; color: var(--cream); }
+  .c-man .btn-line:hover { background: var(--cream); color: var(--green); border-color: var(--cream); }
+  /* faixas que se montam: cópias da foto em tiras (criadas pelo JS) */
+  .strip { position: absolute; inset: 0; will-change: transform; }
+  .strip img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ---------- Obras: do traço à foto ---------- */
+  .works { --bg: var(--cream); padding-left: 0; padding-right: 0; }
+  .works__head { padding: 0 var(--gut); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 64px; align-items: end; margin-bottom: clamp(40px, 6vh, 72px); }
+  .plan { position: relative; margin: 0 var(--gut); height: clamp(420px, 82vh, 860px); border-radius: 28px; overflow: hidden; background: var(--sand); }
+  .plan img { width: 100%; height: 100%; object-fit: cover; }
+  .plan__svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .plan__svg rect { fill: none; stroke: var(--cream); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+  .plan__cap { position: absolute; left: 24px; bottom: 22px; z-index: 2; color: var(--cream); font-size: 1rem; background: rgba(14, 36, 22, .55); padding: 8px 14px; border-radius: 999px; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+
+  .marquee { overflow: hidden; padding: clamp(36px, 6vh, 64px) 0; border-bottom: 1.5px solid var(--green); }
+  .marquee__track { display: flex; width: max-content; animation: marq 60s linear infinite; }
+  .marquee span {
+    font-family: var(--display); font-weight: 300; font-size: clamp(2rem, 4.4vw, 4rem); letter-spacing: -.03em; white-space: nowrap;
+    padding-right: .6em; display: inline-flex; align-items: center; gap: .6em;
+  }
+  .marquee span::after { content: ''; width: .5em; height: .25em; background: var(--gold); border-radius: 1em 1em 0 0; display: inline-block; }
+  @keyframes marq { to { transform: translateX(-50%); } }
+
+  .gallery { padding: clamp(36px, 6vh, 64px) 0 0; }
+  .gallery__row {
+    display: flex; gap: clamp(14px, 1.6vw, 22px); overflow-x: auto; padding: 0 var(--gut) 18px;
+    scroll-snap-type: x mandatory; scroll-padding-inline: var(--gut); scrollbar-width: thin; cursor: grab; overscroll-behavior-x: contain;
+  }
+  .gallery__row.dragging { cursor: grabbing; scroll-snap-type: none; }
+  .gallery__row::-webkit-scrollbar { height: 6px; }
+  .gallery__row::-webkit-scrollbar-thumb { background: rgba(47, 96, 36, .35); border-radius: 6px; }
+  .shot { flex: 0 0 clamp(250px, 30vw, 420px); scroll-snap-align: start; margin: 0; }
+  .shot__img { aspect-ratio: 4 / 5; border-radius: 24px; overflow: hidden; background: var(--sand); }
+  .shot__img img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; user-select: none; }
+  .shot figcaption { margin-top: 12px; font-size: 1rem; color: var(--ink-soft); }
+  .gallery__hint { padding: 8px var(--gut) 0; font-size: 1rem; color: var(--ink-soft); }
+
+  /* ---------- Avaliações ---------- */
+  .reviews { --bg: var(--sand); }
+  .reviews__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); margin-top: clamp(40px, 6vh, 72px); }
+  .quote { margin: 0; background: var(--cream); border-radius: 28px; padding: clamp(24px, 2.6vw, 38px); display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
+  .quote blockquote { margin: 0; font-size: 1.125rem; line-height: 1.55; }
+  .quote figcaption { font-size: 1rem; color: var(--ink-soft); display: flex; align-items: center; gap: 10px; }
+  .quote figcaption::before { content: ''; width: 22px; height: 11px; background: var(--gold); border-radius: 22px 22px 0 0; }
+  .q-big { grid-column: 1 / span 7; grid-row: span 2; background: var(--green); color: var(--cream); }
+  .q-big blockquote { font-family: var(--display); font-weight: 500; font-size: clamp(1.7rem, 2.8vw, 2.7rem); letter-spacing: -.025em; line-height: 1.12; }
+  .q-big figcaption { color: rgba(247, 243, 234, .85); }
+  .q-a { grid-column: 8 / span 5; }
+  .q-b { grid-column: 8 / span 5; }
+  .q-c { grid-column: 1 / span 4; }
+  .q-d { grid-column: 5 / span 4; }
+  .q-e { grid-column: 9 / span 4; }
+  .reviews__foot { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; }
+
+  /* ---------- Investimento ---------- */
+  .invest { --bg: var(--cream); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(40px, 7vw, 120px); align-items: center; }
+  .invest__list { list-style: none; margin: clamp(32px, 5vh, 56px) 0; padding: 0; border-top: 1.5px solid var(--green); }
+  .invest__list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 8px 32px; padding: 22px 0; border-bottom: 1.5px solid rgba(47, 96, 36, .25); align-items: baseline; }
+  .invest__list strong { font-family: var(--display); font-weight: 600; font-size: clamp(1.5rem, 2.4vw, 2.2rem); letter-spacing: -.025em; line-height: 1.05; }
+  .invest__list span { color: var(--ink-soft); }
+  .invest__media { position: relative; aspect-ratio: 4 / 5; width: 100%; max-width: 480px; justify-self: end; }
+  .invest__note { margin-top: 18px; font-size: 1rem; color: var(--ink-soft); }
+
+  /* ---------- Dúvidas ---------- */
+  .faq { --bg: var(--sand); display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(40px, 7vw, 120px); }
+  .faq__aside { align-self: start; position: sticky; top: calc(var(--head) + 40px); display: grid; gap: 24px; }
+  .faq__list { border-top: 1.5px solid var(--green); }
+  .qa { border-bottom: 1.5px solid rgba(47, 96, 36, .25); }
+  .qa summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    padding: 24px 0; font-family: var(--display); font-weight: 600; font-size: clamp(1.3rem, 2vw, 1.75rem); letter-spacing: -.02em; line-height: 1.15;
+    min-height: 44px;
+  }
+  .qa summary::-webkit-details-marker { display: none; }
+  .qa summary::after {
+    content: ''; flex: none; width: 28px; height: 14px; border: 1.5px solid var(--green); border-bottom: 0; border-radius: 28px 28px 0 0;
+    transition: background-color var(--d1) var(--ease), transform var(--d1) var(--ease);
+  }
+  .qa[open] summary::after { background: var(--gold); border-color: var(--gold); }
+  .qa__a { padding: 0 0 26px; max-width: 60ch; color: var(--ink-soft); display: grid; gap: 14px; }
+  .qa__a a { color: var(--green); font-weight: 500; }
+
+  /* ---------- Chamada final: o sol se pondo ---------- */
+  .final { --bg: var(--night); overflow: hidden; padding-bottom: 0; }
+  .final__inner { position: relative; z-index: 2; display: grid; gap: 32px; max-width: 980px; }
+  .final .h2 { max-width: 18ch; font-size: clamp(2.4rem, 5.4vw, 5.6rem); }
+  .final__cta { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; }
+  .final__cta .proof { color: var(--cream); }
+  .final__cta .proof svg { stroke: var(--gold); }
+  .final__sky { position: relative; height: clamp(220px, 34vh, 380px); margin: clamp(48px, 8vh, 96px) calc(var(--gut) * -1) 0; }
+  .final__sunclip { position: absolute; left: 50%; bottom: 0; width: min(64vw, 720px); aspect-ratio: 2 / 1; transform: translateX(-50%); overflow: hidden; }
+  .final__sun { width: 100%; height: 100%; background: var(--gold); border-radius: 9999px 9999px 0 0; }
+  .final__sky::before {
+    /* o brilho do entardecer, sem bordas */
+    content: ''; position: absolute; left: 50%; bottom: 0; width: 120%; height: 160%; transform: translateX(-50%);
+    background: radial-gradient(50% 50% at 50% 100%, rgba(245, 184, 0, .22), rgba(245, 184, 0, 0) 70%);
+    pointer-events: none;
+  }
+  .final__line { position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--gold); }
+
+  /* ---------- Rodapé ---------- */
+  .foot { --bg: var(--sand); padding-top: clamp(64px, 10vh, 112px); padding-bottom: 104px; } /* espaço para o botão fixo não cobrir o texto */
+  .foot__grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 40px; }
+  .foot h3 { margin: 0 0 12px; font-family: var(--display); font-weight: 600; font-size: 1.15rem; letter-spacing: -.01em; }
+  .foot p, .foot a { font-size: 1rem; line-height: 1.6; }
+  .foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .foot__logo { width: 150px; margin-bottom: 18px; }
+  .foot__legal { margin-top: 56px; padding-top: 24px; border-top: 1.5px solid var(--green); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; color: var(--ink-soft); }
+
+  /* ---------- WhatsApp fixo ---------- */
+  .wa-float {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--green); color: #fff; box-shadow: 0 10px 30px rgba(14, 36, 22, .28);
+    opacity: 0; transform: translateY(16px) scale(.9); pointer-events: none;
+    transition: opacity var(--d1) var(--ease), transform var(--d1) var(--ease);
+  }
+  .wa-float svg { width: 28px; height: 28px; fill: currentColor; }
+  .wa-float.show { opacity: 1; transform: none; pointer-events: auto; }
+
+  /* ---------- Abertura ---------- */
+  .intro-layer { display: none; }
+  .intro .intro-layer { display: block; position: fixed; inset: 0; z-index: 80; pointer-events: none; --r: 0px; }
+  .intro-layer__veil {
+    position: absolute; inset: 0; background: var(--cream);
+    -webkit-mask-image: radial-gradient(circle at var(--hx, 70%) var(--hy, 70%), transparent var(--r), #000 calc(var(--r) + 1px));
+            mask-image: radial-gradient(circle at var(--hx, 70%) var(--hy, 70%), transparent var(--r), #000 calc(var(--r) + 1px));
+  }
+  .intro-layer__line { position: absolute; left: 0; right: 0; top: var(--hy, 70%); height: 1.5px; background: var(--green); transform: scaleX(0); transform-origin: left center; }
+  .intro-layer__sunclip { position: absolute; left: calc(var(--hx, 70%) - var(--sr, 80px)); top: calc(var(--hy, 70%) - var(--sr, 80px)); width: calc(var(--sr, 80px) * 2); height: var(--sr, 80px); overflow: hidden; }
+  .intro-layer__sun { width: 100%; height: 100%; background: var(--gold); border-radius: 9999px 9999px 0 0; transform: translateY(101%); }
+  .intro-layer__ring { position: absolute; left: var(--hx, 70%); top: var(--hy, 70%); width: calc(var(--r) * 2); height: calc(var(--r) * 2); transform: translate(-50%, -50%); border: 1.5px solid var(--gold); border-radius: 50%; clip-path: inset(0 0 50% 0); opacity: 0; }
+
+  .intro .site-header { opacity: 0; }
+  .intro .hero__title .w > span { transform: translateY(105%); }
+  .intro .hero__cta, .intro .hero__lead, .intro .hero__chips li { opacity: 0; transform: translateY(18px); }
+  .intro .hero .rim { opacity: 0; }
+  .intro body { overflow: hidden; }
+
+  /* ---------- Tablet ---------- */
+  @media (max-width: 1100px) {
+    .c-res { grid-column: 1 / span 6; min-height: 520px; }
+    .c-ind { grid-column: 7 / span 6; }
+    .c-com { grid-column: 7 / span 6; }
+    .c-esp { grid-column: 1 / span 6; }
+    .c-man { grid-column: 7 / span 6; grid-row: span 2; }
+    .foot__grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* ---------- Celular ---------- */
+  @media (max-width: 819px) {
+    :root { --head: 64px; }
+    .nav, .head-cta { display: none; }
+    .sunpath { margin-left: auto; }
+    .menu-btn {
+      display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; position: relative; z-index: 2;
+      border: 1.5px solid var(--green); background: var(--cream); color: var(--green); cursor: pointer;
+    }
+    .menu-btn svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .menu-btn path { transition: transform var(--d1) var(--ease); transform-origin: center; }
+    .menu-btn[aria-expanded="true"] .l1 { transform: translateY(4px) rotate(45deg); }
+    .menu-btn[aria-expanded="true"] .l2 { transform: translateY(-4px) rotate(-45deg); }
+    .logo { width: 100px; }
+
+    .hero { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "media" "title" "cta" "lead"; padding-top: calc(var(--head) + 12px); padding-bottom: 28px; min-height: auto; }
+    .hero__media { justify-self: stretch; max-width: none; height: min(40svh, 380px); }
+    .rim { inset: -10px -10px 0 -10px; }
+    .hero__title { margin: 22px 0 0; font-size: clamp(2.3rem, 10.4vw, 3.4rem); max-width: 12ch; }
+    .hero__cta { padding-top: 18px; gap: 12px; }
+    .hero__lead { padding-top: 16px; font-size: 1.0625rem; }
+    .hero .btn-wa, .final .btn-wa, .invest .btn-wa { width: 100%; justify-content: center; font-size: 1.0625rem; padding: 0 18px; }
+    .hero__chips { display: none; } /* no celular o texto de apoio já lista as etapas */
+
+    .manifesto, .how, .invest, .faq, .works__head { grid-template-columns: 1fr; }
+    .manifesto__media { justify-self: start; max-width: 300px; }
+    .how__aside, .faq__aside { position: static; }
+    .steps { padding-left: 40px; }
+    .step::before { left: -37px; }
+
+    .bento { grid-template-columns: 1fr; }
+    .bento > * { grid-column: auto !important; grid-row: auto !important; }
+    .c-res { min-height: 440px; }
+    .card { min-height: 320px; }
+    .c-man { min-height: 0; }
+
+    .plan { height: 62svh; }
+    .reviews__grid { grid-template-columns: 1fr; }
+    .reviews__grid > * { grid-column: auto !important; grid-row: auto !important; }
+    .invest__list li { grid-template-columns: 1fr; }
+    .invest__media { justify-self: start; max-width: 320px; }
+    .final__sunclip { width: 88vw; }
+    .foot__grid { grid-template-columns: 1fr; gap: 32px; }
+    .wa-float { width: 54px; height: 54px; right: 14px; bottom: 14px; }
+  }
+  @media (max-width: 400px) {
+    /* o ícone oficial já diz WhatsApp; o nome completo continua para leitores de tela */
+    .wa-tail { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .manifesto__text .word { color: var(--cream); }
+    .manifesto__text .word.gold { color: var(--gold); }
+    .step::before { background: var(--gold); border-color: var(--gold); }
+  }
+</style>
+</head>
+
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.6 2.6L16 9.6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.2 2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
+</svg>
+
+<!-- Abertura: o sol nasce no horizonte e abre a foto da hero -->
+<div class="intro-layer" aria-hidden="true">
+  <div class="intro-layer__veil"></div>
+  <div class="intro-layer__line"></div>
+  <div class="intro-layer__sunclip"><div class="intro-layer__sun"></div></div>
+  <div class="intro-layer__ring"></div>
+</div>
+
+<header class="site-header" id="topo">
+  <a class="logo" href="#topo" aria-label="Biossol Energia, voltar ao início">
+    <img src="img/15-logo-provisorio-300.webp" alt="Biossol Energia" width="300" height="181">
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#obras">Obras</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <svg class="sunpath" viewBox="0 0 44 24" aria-hidden="true">
+    <path d="M4 22 A18 18 0 0 1 40 22"/>
+    <line x1="0" y1="22.75" x2="44" y2="22.75"/>
+    <circle class="sunpath__dot" cx="4" cy="22" r="3.2"/>
+  </svg>
+  <a class="head-cta" href="/wa/cabecalho" data-wa="cabecalho">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp
+  </a>
+  <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 8h16"/><path class="l2" d="M4 16h16"/></svg>
+  </button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu">
+  <a class="menu__link" href="#como-funciona">Como funciona</a>
+  <a class="menu__link" href="#para-cada-telhado">Para cada telhado</a>
+  <a class="menu__link" href="#obras">Obras</a>
+  <a class="menu__link" href="#avaliacoes">Avaliações</a>
+  <a class="menu__link" href="#duvidas">Dúvidas</a>
+  <a class="btn-wa" href="/wa/menu" data-wa="menu">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>Simular minha economia
+  </a>
+</nav>
+
+<main id="conteudo">
+
+  <!-- 1. Hero -->
+  <section class="hero" aria-labelledby="hero-title" data-bg="#F7F3EA">
+    <div class="hero__horizon" aria-hidden="true"></div>
+
+    <h1 class="hero__title" id="hero-title">
+      <span class="w"><span>Seu</span></span>
+      <span class="w"><span>telhado</span></span>
+      <span class="w"><span>em</span></span>
+      <span class="w"><span>Natal</span></span>
+      <span class="w"><span>pode</span></span>
+      <span class="w"><span class="hl">pagar</span></span>
+      <span class="w"><span>a</span></span>
+      <span class="w"><span>conta</span></span>
+      <span class="w"><span>de</span></span>
+      <span class="w"><span>luz.</span></span>
+    </h1>
+
+    <div class="hero__media">
+      <div class="rim" aria-hidden="true"></div>
+      <div class="arch">
+        <img src="img/01-hero-fim-de-tarde-900.webp"
+             srcset="img/01-hero-fim-de-tarde-800.webp 800w, img/01-hero-fim-de-tarde-900.webp 900w"
+             sizes="(min-width: 820px) 44vw, 100vw"
+             width="900" height="1125" fetchpriority="high"
+             alt="Telhado coberto de placas solares instaladas pela Biossol, com um bairro de Natal e coqueiros ao fundo no fim da tarde">
+      </div>
+      <ul class="hero__chips" aria-label="O que está incluso">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Projeto de engenharia</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Homologação na Cosern</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Monitoramento remoto</li>
+      </ul>
+    </div>
+
+    <div class="hero__cta">
+      <a class="btn-wa" href="/wa/hero" data-wa="hero">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>
+        <span>Simular minha economia<span class="wa-tail"> no WhatsApp</span></span>
+      </a>
+      <a class="proof" href="https://www.google.com/maps/place/BIOSSOL+ENERGIA/@-5.8279245,-35.2230445,17z/data=!4m6!3m5!1s0x7b257d0051cbca7:0xbd2a4f2445df94a4!8m2!3d-5.8279245!4d-35.2230445!16s%2Fg%2F11nj97_pw0" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+        <strong>5,0 no Google</strong><span>15 avaliações</span>
+      </a>
+    </div>
+
+    <p class="hero__lead">Energia solar com engenharia do começo ao fim: estudo da sua conta, projeto, instalação e homologação na Cosern. Para casas, comércios e indústrias do RN.</p>
+  </section>
+
+  <!-- 2. Manifesto -->
+  <section class="sec manifesto is-dark grid-bg" aria-label="Manifesto" data-bg="#0E2416">
+    <div>
+      <p class="manifesto__text" data-manifesto>Olhando de cima, a diferença fica clara: enquanto a vizinhança ainda paga conta de luz cheia, essa residência já gera a [própria energia].</p>
+      <p class="manifesto__src">Biossol Energia, sobre mais uma obra entregue em Natal.</p>
+    </div>
+    <div class="manifesto__media" data-inview>
+      <div class="rim" aria-hidden="true"></div>
+      <div class="arch">
+        <img src="img/02-manifesto-horizonte-800.webp" width="709" height="709" loading="lazy" decoding="async"
+             alt="Sol baixo no horizonte sobre fileiras de placas solares, com coqueiros ao fundo">
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Como funciona -->
+  <section class="sec how" id="como-funciona" aria-labelledby="how-title" data-bg="#F7F3EA">
+    <div class="how__aside">
+      <h2 class="h2" id="how-title" data-split>Você manda a foto da conta. A gente <em>cuida do resto.</em></h2>
+      <p class="lede" data-reveal>Do primeiro cálculo ao sistema liberado para gerar, uma equipe só acompanha a sua obra. Você não precisa ir à Cosern nem procurar instalador.</p>
+      <div class="how__photo zoom" data-inview>
+        <img src="img/13-pos-venda-sob-paineis-800.webp"
+             srcset="img/13-pos-venda-sob-paineis-800.webp 800w, img/13-pos-venda-sob-paineis-1600.webp 1200w"
+             sizes="(min-width: 820px) 38vw, 90vw" width="1200" height="1200" loading="lazy" decoding="async"
+             alt="Placas solares vistas por baixo, com a estrutura metálica e a luz do sol passando entre elas">
+      </div>
+    </div>
+
+    <ol class="steps" data-steps>
+      <span class="steps__track" aria-hidden="true"></span>
+      <span class="steps__fill" aria-hidden="true"></span>
+      <li class="step">
+        <span class="step__n">01</span>
+        <h3>Estudo de viabilidade</h3>
+        <p>Você manda uma foto da conta de luz pelo WhatsApp. A partir do seu consumo, a gente calcula o tamanho certo do sistema e quanto ele pode economizar.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">02</span>
+        <h3>Projeto de engenharia</h3>
+        <p>Dimensionamento, proteção elétrica e estrutura pensados para o seu telhado. Instalar energia solar não é só colocar painéis no telhado.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">03</span>
+        <h3>Equipamentos</h3>
+        <p>Placas, inversor (o aparelho que transforma a energia das placas na energia da sua casa) e estrutura de fixação escolhidos para o projeto.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">04</span>
+        <h3>Instalação</h3>
+        <p>Equipe com EPI e ferramentas especializadas, com fixação que respeita o telhado e o desenho do imóvel.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">05</span>
+        <h3>Homologação na Cosern</h3>
+        <p>A papelada e a vistoria com a concessionária ficam com a gente, até o sistema ser liberado para gerar.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">06</span>
+        <h3>Monitoramento remoto</h3>
+        <p>Você acompanha a geração pelo celular, e a gente também.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">07</span>
+        <h3>Garantia e suporte</h3>
+        <p>Pós-venda de verdade: se precisar, você fala com quem fez a obra. Limpeza e manutenção preventiva quando o sistema pedir.</p>
+      </li>
+    </ol>
+  </section>
+
+  <div class="horizon-wrap" aria-hidden="true" data-bgless><div class="horizon-div" style="--sun-x: 30%" data-inview></div></div>
+
+  <!-- 4. Para cada telhado -->
+  <section class="sec roofs" id="para-cada-telhado" aria-labelledby="roofs-title" data-bg="#EDE5D3">
+    <div class="roofs__head">
+      <h2 class="h2" id="roofs-title" data-split>Casa, comércio ou terreno: o sistema é <em>desenhado</em> para o seu caso.</h2>
+      <p class="lede" data-reveal>Residências, comércios e indústrias em todo o RN, com atendimento também no Rio de Janeiro.</p>
+    </div>
+
+    <div class="bento">
+      <article class="card card--photo c-res">
+        <div class="card__img" data-strips>
+          <img src="img/04-residencias-800.webp"
+               srcset="img/04-residencias-800.webp 800w, img/04-residencias-1600.webp 1200w"
+               sizes="(min-width: 820px) 40vw, 92vw" width="1200" height="1200" loading="lazy" decoding="async"
+               alt="Duas águas de telhado cobertas de placas solares, com a cumeeira de telha cerâmica no meio">
+        </div>
+        <div class="card__body">
+          <h3>Residências</h3>
+          <p>Telha cerâmica, fibrocimento ou laje. A fixação respeita o telhado e o desenho da casa.</p>
+        </div>
+      </article>
+
+      <article class="card card--photo c-ind">
+        <div class="card__img" data-strips>
+          <img src="img/06-industria-solo-800.webp"
+               srcset="img/06-industria-solo-800.webp 800w, img/06-industria-solo-1600.webp 1280w"
+               sizes="(min-width: 820px) 56vw, 92vw" width="1280" height="1280" loading="lazy" decoding="async"
+               alt="Usina solar montada em estrutura no solo, em terreno rural do Rio Grande do Norte">
+        </div>
+        <div class="card__body">
+          <h3>Indústrias e usinas no solo</h3>
+          <p>Quando o telhado não comporta, a estrutura vai para o terreno.</p>
+        </div>
+      </article>
+
+      <article class="card card--photo c-com">
+        <div class="card__img" data-strips>
+          <img src="img/05-comercios-800.webp" width="667" height="667" loading="lazy" decoding="async"
+               alt="Telhado metálico de um comércio coberto de placas solares">
+        </div>
+        <div class="card__body">
+          <h3>Comércios</h3>
+          <p>A conta que pesa todo mês vira investimento no próprio imóvel.</p>
+        </div>
+      </article>
+
+      <article class="card card--photo c-esp">
+        <div class="card__img" data-strips>
+          <img src="img/07-pergolado-800.webp" width="480" height="854" loading="lazy" decoding="async"
+               alt="Pergolado de madeira com placas solares no lugar do telhado, sobre piso de pedra">
+        </div>
+        <div class="card__body">
+          <h3>Pergolados e carregador de carro elétrico</h3>
+          <p>A garagem e a área de lazer também podem gerar energia.</p>
+        </div>
+      </article>
+
+      <article class="card c-man">
+        <div class="card__body">
+          <h3>Já tem energia solar?</h3>
+          <p>Placa suja gera menos. Fazemos limpeza e manutenção preventiva para o seu sistema voltar a produzir no máximo.</p>
+          <a class="btn-line" href="/wa/manutencao" data-wa="manutencao">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar limpeza
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. Obras -->
+  <section class="sec works" id="obras" aria-labelledby="works-title" data-bg="#F7F3EA">
+    <div class="works__head">
+      <h2 class="h2" id="works-title" data-split>Telhados de Natal que <em>já geram</em> a própria energia.</h2>
+      <p class="lede" data-reveal>Toda obra começa num desenho. Aqui é o projeto virando telhado de verdade.</p>
+    </div>
+
+    <div class="plan" data-plan>
+      <img src="img/03-vista-de-cima-800.webp" width="720" height="720" loading="lazy" decoding="async"
+           alt="Vista de drone de um telhado com placas solares organizadas em fileiras, entre telhas e caixas d'água">
+      <svg class="plan__svg" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <p class="plan__cap">Projeto e obra, vista de cima</p>
+    </div>
+
+    <div class="marquee" aria-label="Bairros e cidades com obras da Biossol">
+      <div class="marquee__track">
+        <span>Ponta Negra</span><span>Alecrim</span><span>Zona Norte</span><span>Nossa Senhora da Apresentação</span><span>Nova Parnamirim</span><span>Capim Macio</span><span>Emaús</span><span>São José de Mipibu</span>
+        <span aria-hidden="true">Ponta Negra</span><span aria-hidden="true">Alecrim</span><span aria-hidden="true">Zona Norte</span><span aria-hidden="true">Nossa Senhora da Apresentação</span><span aria-hidden="true">Nova Parnamirim</span><span aria-hidden="true">Capim Macio</span><span aria-hidden="true">Emaús</span><span aria-hidden="true">São José de Mipibu</span>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <div class="gallery__row" data-drag tabindex="0" aria-label="Galeria de obras, role para o lado">
+        <figure class="shot">
+          <div class="shot__img zoom" data-inview><img src="img/08-galeria-alecrim-800.webp" width="800" height="800" loading="lazy" decoding="async" alt="Dois blocos de placas solares entre telhados e caixas d'água no Alecrim"></div>
+          <figcaption>Alecrim, Natal</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot__img zoom" data-inview><img src="img/09-galeria-ponta-negra-800.webp" width="800" height="800" loading="lazy" decoding="async" alt="Casa em Ponta Negra com placas solares nas duas águas do telhado"></div>
+          <figcaption>Ponta Negra, Natal</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot__img zoom" data-inview><img src="img/10-galeria-zona-norte-800.webp" width="800" height="800" loading="lazy" decoding="async" alt="Placas solares instaladas sobre telha vermelha na Zona Norte"></div>
+          <figcaption>Zona Norte, Natal</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot__img zoom" data-inview><img src="img/11-galeria-telhado-largo-800.webp" width="800" height="635" loading="lazy" decoding="async" alt="Telhado residencial grande coberto de placas, com a cidade no horizonte"></div>
+          <figcaption>Natal</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot__img zoom" data-inview><img src="img/12-galeria-estrutura-800.webp" width="800" height="800" loading="lazy" decoding="async" alt="Placas solares em estrutura elevada sobre laje, com um prédio azul ao fundo"></div>
+          <figcaption>Rio Grande do Norte</figcaption>
+        </figure>
+      </div>
+      <p class="gallery__hint">Arraste para ver mais obras. Tem muito mais no <a href="https://www.instagram.com/biossolenergia/" target="_blank" rel="noopener">Instagram @biossolenergia</a>.</p>
+    </div>
+  </section>
+
+  <!-- 6. Avaliações -->
+  <section class="sec reviews" id="avaliacoes" aria-labelledby="reviews-title" data-bg="#EDE5D3">
+    <h2 class="h2" id="reviews-title" data-split><em>5,0</em> no Google, nas palavras de quem instalou.</h2>
+
+    <div class="reviews__grid">
+      <figure class="quote q-big" data-reveal>
+        <blockquote><p>"O atendimento do proprietário é super diferenciado e o serviço ficou impecável. Além de tudo, cumpriram o prazo combinado à risca."</p></blockquote>
+        <figcaption>Arnaldo, no Google</figcaption>
+      </figure>
+      <figure class="quote q-a" data-reveal style="--delay:.08s">
+        <blockquote><p>"Atendimento de excelência, profissionais tecnicamente qualificados, trabalho de forma humanizada, entrega de acordo com o combinado e preço acessível."</p></blockquote>
+        <figcaption>Niceli, no Google</figcaption>
+      </figure>
+      <figure class="quote q-b" data-reveal style="--delay:.16s">
+        <blockquote><p>"Excelentes profissionais, muito atencioso e preço justo."</p></blockquote>
+        <figcaption>André, no Google</figcaption>
+      </figure>
+      <figure class="quote q-c" data-reveal>
+        <blockquote><p>"Foram muito atenciosos, esclareceram todas as minhas dúvidas e cumpriram tudo conforme combinado."</p></blockquote>
+        <figcaption>Milena, no Google</figcaption>
+      </figure>
+      <figure class="quote q-d" data-reveal style="--delay:.08s">
+        <blockquote><p>"Super recomendo, trabalho maravilhoso, proprietário muito atencioso, e tudo dentro do prazo."</p></blockquote>
+        <figcaption>Karla, no Google</figcaption>
+      </figure>
+      <figure class="quote q-e" data-reveal style="--delay:.16s">
+        <blockquote><p>"A melhor possível,estão sempre a disposição para qualquer dúvida"</p></blockquote>
+        <figcaption>Rosana, no Google</figcaption>
+      </figure>
+    </div>
+
+    <div class="reviews__foot">
+      <a class="link-arrow" href="https://www.google.com/maps/place/BIOSSOL+ENERGIA/@-5.8279245,-35.2230445,17z/data=!4m6!3m5!1s0x7b257d0051cbca7:0xbd2a4f2445df94a4!8m2!3d-5.8279245!4d-35.2230445!16s%2Fg%2F11nj97_pw0" target="_blank" rel="noopener">Ler as 15 avaliações no Google</a>
+    </div>
+  </section>
+
+  <!-- 7. Investimento -->
+  <section class="sec invest" id="investimento" aria-labelledby="invest-title" data-bg="#F7F3EA">
+    <div>
+      <h2 class="h2" id="invest-title" data-split>Dá para começar <em>sem entrada.</em></h2>
+      <ul class="invest__list">
+        <li data-reveal><strong>Sem entrada</strong><span>Você começa a gerar sem tirar dinheiro do bolso no início.</span></li>
+        <li data-reveal style="--delay:.08s"><strong>Em até 120x</strong><span>Parcelas que cabem no orçamento do mês.</span></li>
+        <li data-reveal style="--delay:.16s"><strong>Simulação gratuita</strong><span>Mande a foto da conta e receba o tamanho do sistema e a economia estimada para o seu consumo.</span></li>
+      </ul>
+      <a class="btn-wa" href="/wa/investimento" data-wa="investimento">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>
+        <span>Pedir minha simulação<span class="wa-tail"> no WhatsApp</span></span>
+      </a>
+      <p class="invest__note">Condições sujeitas à análise de crédito da instituição financeira.</p>
+    </div>
+    <div class="invest__media" data-inview>
+      <div class="rim" aria-hidden="true"></div>
+      <div class="arch zoom" data-inview>
+        <img src="img/14-final-ceu-800.webp"
+             srcset="img/14-final-ceu-800.webp 800w, img/14-final-ceu-1600.webp 1600w"
+             sizes="(min-width: 820px) 34vw, 80vw" width="1600" height="2133" loading="lazy" decoding="async"
+             alt="Placas solares contra o céu azul com nuvens de Natal">
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Dúvidas -->
+  <section class="sec faq" id="duvidas" aria-labelledby="faq-title" data-bg="#EDE5D3">
+    <div class="faq__aside">
+      <h2 class="h2" id="faq-title" data-split>As perguntas que <em>todo mundo</em> faz antes de instalar.</h2>
+      <p class="lede" data-reveal>Ficou outra dúvida? Pergunta direto pra gente no WhatsApp.</p>
+    </div>
+
+    <div class="faq__list">
+      <details class="qa">
+        <summary>Energia solar é cara. Preciso ter o dinheiro todo agora?</summary>
+        <div class="qa__a">
+          <p>Não. Dá para começar sem entrada e parcelar em até 120x, e a simulação é gratuita: você vê o tamanho do sistema e a economia estimada antes de decidir.</p>
+          <p><a href="/wa/duvidas" data-wa="duvidas">Mandar a foto da minha conta</a></p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>E quando chove ou o dia fica nublado?</summary>
+        <div class="qa__a">
+          <p>As placas geram com a luz do sol, não com o calor. Em dia nublado a geração cai, mas não para. E a energia que sobra nos dias de sol vira crédito na Cosern para compensar os dias mais fracos.</p>
+          <p><a href="/wa/duvidas" data-wa="duvidas">Tirar essa dúvida no WhatsApp</a></p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>Minha conta vai zerar?</summary>
+        <div class="qa__a">
+          <p>Zerar não existe. Sempre fica a taxa mínima da Cosern e, pela Lei 14.300 (a lei que regula a geração própria de energia), uma parte do custo de uso da rede. O projeto é dimensionado para a maior economia possível no seu consumo.</p>
+          <p><a href="/wa/duvidas" data-wa="duvidas">Ver quanto a minha conta pode cair</a></p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>Tenho medo de instalação malfeita. Como sei que vai ficar certo?</summary>
+        <div class="qa__a">
+          <p>Instalar energia solar não é só colocar painéis no telhado; envolve engenharia, dimensionamento correto, proteção elétrica e segurança para o seu patrimônio e para a sua família. Uma instalação mal feita pode gerar perdas de eficiência, curto-circuito e até princípio de incêndio. Por isso cada obra começa num projeto.</p>
+          <p><a href="/wa/duvidas" data-wa="duvidas">Falar com quem faz o projeto</a></p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>E a burocracia com a Cosern?</summary>
+        <div class="qa__a">
+          <p>Fica com a gente, do projeto à homologação. Você não precisa ir à concessionária: acompanhamos a papelada e a vistoria até o sistema ser liberado para gerar.</p>
+          <p><a href="/wa/duvidas" data-wa="duvidas">Começar pelo WhatsApp</a></p>
+        </div>
+      </details>
+      <details class="qa">
+        <summary>E depois de instalado, se eu precisar de alguma coisa?</summary>
+        <div class="qa__a">
+          <p>Você tem monitoramento remoto, garantia e suporte pós-venda, com a mesma equipe que fez a obra. Também fazemos limpeza e manutenção preventiva das placas.</p>
+          <p><a href="/wa/duvidas" data-wa="duvidas">Falar com o suporte</a></p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 9. Chamada final -->
+  <section class="sec final is-dark grid-bg" aria-labelledby="final-title" data-bg="#0E2416">
+    <div class="final__inner">
+      <h2 class="h2" id="final-title" data-split>Mande a foto da sua conta. A gente mostra <em>quanto ela pode cair.</em></h2>
+      <div class="final__cta" data-reveal>
+        <a class="btn-wa btn-wa--gold" href="/wa/final" data-wa="final">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>
+          <span>Simular minha economia<span class="wa-tail"> no WhatsApp</span></span>
+        </a>
+        <a class="proof" href="https://www.google.com/maps/place/BIOSSOL+ENERGIA/@-5.8279245,-35.2230445,17z/data=!4m6!3m5!1s0x7b257d0051cbca7:0xbd2a4f2445df94a4!8m2!3d-5.8279245!4d-35.2230445!16s%2Fg%2F11nj97_pw0" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+          <strong>5,0 no Google</strong><span>15 avaliações</span>
+        </a>
+      </div>
+    </div>
+    <div class="final__sky" aria-hidden="true">
+      <div class="final__sunclip"><div class="final__sun"></div></div>
+      <div class="final__line"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="sec foot" data-bg="#EDE5D3">
+  <div class="foot__grid">
+    <div>
+      <img class="foot__logo" src="img/15-logo-provisorio-300.webp" alt="Biossol Energia" width="300" height="181" loading="lazy" decoding="async">
+      <p>Engenharia solar do projeto à homologação, para residências, comércios e indústrias do RN.</p>
+    </div>
+    <div>
+      <h3>Onde estamos</h3>
+      <p><a href="https://www.google.com/maps/place/BIOSSOL+ENERGIA/@-5.8279245,-35.2230445,17z/data=!4m6!3m5!1s0x7b257d0051cbca7:0xbd2a4f2445df94a4!8m2!3d-5.8279245!4d-35.2230445!16s%2Fg%2F11nj97_pw0" target="_blank" rel="noopener">R. João Célso Filho, 1950<br>Lagoa Nova, Natal/RN<br>59064-320</a></p>
+      <p>Segunda a sexta, das 9h às 17h</p>
+    </div>
+    <div>
+      <h3>Fale com a gente</h3>
+      <ul>
+        <li><a href="/wa/rodape" data-wa="rodape">WhatsApp (84) 98809-1010</a></li>
+        <li><a href="https://www.instagram.com/biossolenergia/" target="_blank" rel="noopener">Instagram @biossolenergia</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Atendimento</h3>
+      <p>Todo o Rio Grande do Norte e o Rio de Janeiro.</p>
+    </div>
+  </div>
+  <div class="foot__legal">
+    <p>Responsável técnico: [CONFIRMAR nome], CREA-RN [CONFIRMAR número].</p>
+    <p>Biossol, com dois S. © 2026 Biossol Energia.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="/wa/flutuante" data-wa="flutuante" aria-label="Simular minha economia no WhatsApp">
+  <svg aria-hidden="true"><use href="#i-wa"/></svg>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Energia solar é cara. Preciso ter o dinheiro todo agora?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Não. Dá para começar sem entrada e parcelar em até 120x, e a simulação é gratuita: você vê o tamanho do sistema e a economia estimada antes de decidir." } },
+    { "@type": "Question", "name": "E quando chove ou o dia fica nublado?",
+      "acceptedAnswer": { "@type": "Answer", "text": "As placas geram com a luz do sol, não com o calor. Em dia nublado a geração cai, mas não para. E a energia que sobra nos dias de sol vira crédito na Cosern para compensar os dias mais fracos." } },
+    { "@type": "Question", "name": "Minha conta vai zerar?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Zerar não existe. Sempre fica a taxa mínima da Cosern e, pela Lei 14.300, uma parte do custo de uso da rede. O projeto é dimensionado para a maior economia possível no seu consumo." } },
+    { "@type": "Question", "name": "Tenho medo de instalação malfeita. Como sei que vai ficar certo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Instalar energia solar não é só colocar painéis no telhado; envolve engenharia, dimensionamento correto, proteção elétrica e segurança para o seu patrimônio e para a sua família. Por isso cada obra começa num projeto." } },
+    { "@type": "Question", "name": "E a burocracia com a Cosern?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Fica com a Biossol, do projeto à homologação. Você não precisa ir à concessionária: a equipe acompanha a papelada e a vistoria até o sistema ser liberado para gerar." } },
+    { "@type": "Question", "name": "E depois de instalado, se eu precisar de alguma coisa?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Você tem monitoramento remoto, garantia e suporte pós-venda, com a mesma equipe que fez a obra. A Biossol também faz limpeza e manutenção preventiva das placas." } }
+  ]
+}
+</script>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var d = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isDesk = window.matchMedia('(min-width: 820px)');
+
+  /* ---------- WhatsApp: cada botão passa por /wa/<origem>, que conta o clique
+     no Web Analytics (plano Hobby) e abre o WhatsApp com a mensagem pronta ---------- */
+  document.querySelectorAll('[data-wa]').forEach(function (a) {
+    a.href = '/wa/' + a.getAttribute('data-wa');
+  });
+
+  /* ---------- Títulos: quebra em palavras para subirem de trás do horizonte ---------- */
+  document.querySelectorAll('[data-split]').forEach(function (el) {
+    var i = 0;
+    function wrap(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+        if (n.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var w = document.createElement('span'); w.className = 'w';
+            var s = document.createElement('span'); s.textContent = part; s.style.setProperty('--i', i++);
+            w.appendChild(s); frag.appendChild(w);
+          });
+          n.parentNode.replaceChild(frag, n);
+        } else if (n.nodeType === 1) { wrap(n); }
+      });
+    }
+    wrap(el);
+  });
+
+  /* ---------- Manifesto: quebra em palavras ---------- */
+  var man = document.querySelector('[data-manifesto]');
+  if (man) {
+    man.innerHTML = man.textContent.replace(/\[([^\]]+)\]|(\S+)/g, function (m, gold, word) {
+      if (gold) return gold.split(' ').map(function (w) { return '<span class="word gold">' + w + '</span>'; }).join(' ');
+      return '<span class="word">' + word + '</span>';
+    });
+  }
+
+  /* ---------- Entradas simples (classe is-in quando aparece) ---------- */
+  var inviewSel = '[data-split], [data-reveal], [data-inview]';
+  if (reduce || !('IntersectionObserver' in window)) {
+    document.querySelectorAll(inviewSel).forEach(function (el) { el.classList.add('is-in'); });
+  } else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -12% 0px' });
+    document.querySelectorAll(inviewSel).forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- Linha do horizonte da hero ---------- */
+  var hero = document.querySelector('.hero');
+  var media = document.querySelector('.hero__media');
+  var horizon = document.querySelector('.hero__horizon');
+  function placeHorizon() {
+    var h = hero.getBoundingClientRect(), m = media.getBoundingClientRect();
+    horizon.style.top = (m.bottom - h.top) + 'px';
+    return { x: m.left + m.width / 2, y: m.bottom, w: m.width };
+  }
+  var geo = placeHorizon();
+  window.addEventListener('resize', function () { geo = placeHorizon(); });
+
+  /* ---------- WhatsApp fixo: só depois do CTA da hero e fora da chamada final ---------- */
+  var float = document.querySelector('.wa-float');
+  var pastHero = false, onFinal = false;
+  function syncFloat() { float.classList.toggle('show', pastHero && !onFinal); }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { pastHero = !e.isIntersecting && e.boundingClientRect.top < 0; syncFloat(); });
+    }).observe(document.querySelector('.hero__cta'));
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { onFinal = e.isIntersecting; syncFloat(); });
+    }).observe(document.querySelector('.final__cta'));
+  }
+
+  /* ---------- Menu do celular ---------- */
+  var menuBtn = document.querySelector('.menu-btn');
+  var menu = document.getElementById('menu');
+  function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    menu.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  /* ---------- Galeria: arrastar com o mouse (no toque é rolagem nativa) ---------- */
+  var row = document.querySelector('[data-drag]');
+  if (row) {
+    var down = false, sx = 0, sl = 0, moved = false;
+    row.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = row.scrollLeft; row.classList.add('dragging'); });
+    window.addEventListener('pointermove', function (e) { if (!down) return; var dx = e.clientX - sx; if (Math.abs(dx) > 3) moved = true; row.scrollLeft = sl - dx; });
+    window.addEventListener('pointerup', function () { if (!down) return; down = false; row.classList.remove('dragging'); });
+    row.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+  }
+
+  /* ---------- Cabeçalho sólido depois da hero ---------- */
+  var header = document.querySelector('.site-header');
+  function solidHeader() { header.classList.toggle('is-solid', window.scrollY > 80); }
+  window.addEventListener('scroll', solidHeader, { passive: true });
+  solidHeader();
+
+  function finishIntro() {
+    clearTimeout(window.__introSafety);
+    d.classList.remove('intro');
+    d.classList.add('intro-done');
+    window.__introDone = true;
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
+  }
+
+  if (reduce) {
+    d.classList.add('no-motion-words', 'no-motion-steps');
+  }
+  if (!window.gsap || !window.ScrollTrigger) {
+    finishIntro();
+    d.classList.remove('motion');
+    d.classList.add('no-motion-words', 'no-motion-steps');
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.defaults({ ease: 'power3.out', duration: 0.9 });
+  /* revisão: ?lento=4 mostra a abertura 4x mais devagar */
+  var slow = parseFloat(new URLSearchParams(location.search).get('lento'));
+  if (slow > 1) gsap.globalTimeline.timeScale(1 / slow);
+
+  /* ---------- Sol de progresso no cabeçalho ---------- */
+  var dot = document.querySelector('.sunpath__dot');
+  ScrollTrigger.create({
+    start: 0, end: 'max',
+    onUpdate: function (self) {
+      var a = Math.PI - self.progress * Math.PI;
+      dot.setAttribute('cx', (22 + 18 * Math.cos(a)).toFixed(2));
+      dot.setAttribute('cy', (22 - 18 * Math.sin(a)).toFixed(2));
+    }
+  });
+
+  if (reduce) return;
+
+  /* ---------- Abertura: o sol nasce no horizonte ---------- */
+  if (d.classList.contains('intro')) {
+    window.scrollTo(0, 0);
+    var layer = document.querySelector('.intro-layer');
+    var sunR = Math.max(44, Math.min(120, geo.w * 0.2));
+    var maxR = Math.hypot(Math.max(geo.x, innerWidth - geo.x), Math.max(geo.y, innerHeight - geo.y)) + 40;
+    layer.style.setProperty('--hx', geo.x + 'px');
+    layer.style.setProperty('--hy', geo.y + 'px');
+    layer.style.setProperty('--sr', sunR + 'px');
+
+    var words = gsap.utils.toArray('.hero__title .w > span');
+    var tl = gsap.timeline();
+    if (slow > 1) window.__intro = tl;
+    tl.to('.intro-layer__line', { scaleX: 1, duration: 0.9 }, 0)
+      .fromTo('.intro-layer__sun', { y: 0, yPercent: 101 }, { yPercent: 0, duration: 0.9 }, 0.45)
+      .set(layer, { '--r': sunR + 'px' }, 1.3)
+      .set('.intro-layer__ring', { opacity: 1 }, 1.3)
+      .to(layer, { '--r': maxR + 'px', duration: 1.2 }, 1.3)
+      .to('.intro-layer__sun', { opacity: 0, duration: 0.6 }, 1.3)
+      .to('.intro-layer__ring', { opacity: 0, duration: 0.6 }, 1.9)
+      .to('.site-header', { opacity: 1, duration: 0.6 }, 1.7)
+      .to(words, { y: 0, yPercent: 0, duration: 0.9, stagger: 0.045 }, 1.55)
+      .to(['.hero__cta', '.hero__lead'], { opacity: 1, y: 0, duration: 0.6, stagger: 0.1 }, 1.95)
+      .to('.hero__chips li', { opacity: 1, y: 0, duration: 0.6, stagger: 0.1 }, 2.05)
+      .to('.hero .rim', { opacity: 1, duration: 0.6 }, 2.0);
+    tl.eventCallback('onComplete', function () {
+      gsap.set([words, '.hero__cta', '.hero__lead', '.hero__chips li', '.hero .rim', '.site-header'], { clearProps: 'all' });
+      finishIntro();
+    });
+  }
+
+  /* ---------- O dia passa: a cor do fundo muda sem corte seco ---------- */
+  var secs = gsap.utils.toArray('[data-bg]');
+  gsap.set('body', { backgroundColor: secs[0].getAttribute('data-bg') });
+  secs.forEach(function (sec, i) {
+    if (i === 0) return;
+    var from = secs[i - 1].getAttribute('data-bg'), to = sec.getAttribute('data-bg');
+    if (from === to) return;
+    gsap.fromTo('body', { backgroundColor: from }, {
+      backgroundColor: to, ease: 'none', immediateRender: false,
+      scrollTrigger: { trigger: sec, start: 'top 85%', end: 'top 55%', scrub: true }
+    });
+  });
+
+  /* ---------- Manifesto: cada palavra acende ---------- */
+  var manWords = gsap.utils.toArray('.manifesto__text .word');
+  ScrollTrigger.create({
+    trigger: '.manifesto__text', start: 'top 80%', end: 'bottom 50%',
+    onUpdate: function (self) {
+      var n = Math.round(self.progress * manWords.length);
+      manWords.forEach(function (w, k) { w.classList.toggle('on', k < n); });
+    }
+  });
+
+  /* ---------- Linha do tempo que se desenha ---------- */
+  var steps = gsap.utils.toArray('.step');
+  gsap.to('.steps__fill', {
+    scaleY: 1, ease: 'none',
+    scrollTrigger: {
+      trigger: '[data-steps]', start: 'top 65%', end: 'bottom 65%', scrub: true,
+      onUpdate: function (self) {
+        var p = self.progress * (steps.length - 1) + 0.05;
+        steps.forEach(function (s, k) { s.classList.toggle('on', k <= p); });
+      }
+    }
+  });
+
+  /* ---------- Faixas que se montam: fileiras de placas encaixando ---------- */
+  document.querySelectorAll('[data-strips]').forEach(function (box) {
+    var img = box.querySelector('img');
+    var n = isDesk.matches ? 6 : 4;
+    var strips = [];
+    for (var k = 0; k < n; k++) {
+      var st = document.createElement('div'); st.className = 'strip'; st.setAttribute('aria-hidden', 'true');
+      st.style.clipPath = 'inset(0 ' + (100 - (k + 1) * 100 / n) + '% 0 ' + (k * 100 / n) + '%)';
+      var c = img.cloneNode(); c.removeAttribute('srcset'); c.src = img.currentSrc || img.src; c.alt = ''; c.loading = 'lazy';
+      st.appendChild(c); box.appendChild(st); strips.push(st);
+    }
+    img.style.visibility = 'hidden';
+    gsap.set(strips, { yPercent: function (k) { return k % 2 ? -100 : 100; } });
+    ScrollTrigger.create({
+      trigger: box, start: 'top 85%', once: true,
+      onEnter: function () {
+        gsap.to(strips, {
+          yPercent: 0, duration: 1.2, stagger: 0.07,
+          onComplete: function () { img.style.visibility = ''; strips.forEach(function (s) { s.remove(); }); }
+        });
+      }
+    });
+  });
+
+  /* ---------- Do traço à foto: o projeto vira telhado ---------- */
+  var plan = document.querySelector('[data-plan]');
+  if (plan) {
+    var svg = plan.querySelector('svg');
+    var ns = 'http://www.w3.org/2000/svg';
+    var cols = isDesk.matches ? 12 : 6, rows = 4;
+    var cw = 70 / cols, ch = 34 / rows;
+    for (var r = 0; r < rows; r++) for (var c = 0; c < cols; c++) {
+      var rc = document.createElementNS(ns, 'rect');
+      rc.setAttribute('x', (15 + c * cw).toFixed(2)); rc.setAttribute('y', (13 + r * ch).toFixed(2));
+      rc.setAttribute('width', (cw - 0.6).toFixed(2)); rc.setAttribute('height', (ch - 0.8).toFixed(2));
+      rc.setAttribute('pathLength', '1'); rc.style.strokeDasharray = '1'; rc.style.strokeDashoffset = '1';
+      svg.appendChild(rc);
+    }
+    var rects = svg.querySelectorAll('rect');
+    var pimg = plan.querySelector('img');
+    gsap.set(pimg, { filter: 'grayscale(1) brightness(.45)', scale: 1.06 });
+    var ptl = gsap.timeline({
+      scrollTrigger: isDesk.matches
+        ? { trigger: plan, start: 'top 75%', end: 'center 45%', scrub: true }
+        : { trigger: plan, start: 'top 70%', once: true }
+    });
+    ptl.to(rects, { strokeDashoffset: 0, duration: 1.2, stagger: { each: 0.02, from: 'start' }, ease: 'none' })
+       .to(pimg, { filter: 'grayscale(0) brightness(1)', scale: 1, duration: 1.2 }, '-=0.4')
+       .to(svg, { opacity: 0, duration: 0.6 }, '-=0.6');
+    if (isDesk.matches) {
+      /* a foto cresce até quase a tela cheia */
+      gsap.fromTo(plan, { clipPath: 'inset(0% 8% 0% 8% round 28px)' }, {
+        clipPath: 'inset(0% 0% 0% 0% round 28px)', ease: 'none',
+        scrollTrigger: { trigger: plan, start: 'top 80%', end: 'top 15%', scrub: true }
+      });
+    }
+  }
+
+  /* ---------- Saída da hero: o sol baixa (só desktop) ---------- */
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 820px)', function () {
+    gsap.to('.hero__media .arch img', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.hero__title', { y: -60, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  });
+
+  /* ---------- Chamada final: o sol se põe atrás do horizonte ---------- */
+  gsap.fromTo('.final__sun', { yPercent: 0 }, {
+    yPercent: 62, ease: 'none',
+    scrollTrigger: { trigger: '.final__sky', start: 'top 90%', end: 'bottom 40%', scrub: true }
+  });
+});
+</script>
+</body>
+</html>
